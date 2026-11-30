@@ -59,12 +59,12 @@ import {initializeApp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase
 import {getAuth,GoogleAuthProvider,signInWithPopup,signInWithEmailAndPassword,signOut,onAuthStateChanged} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
 import {getFirestore,collection,getDocs,getCountFromServer,doc,getDoc,setDoc,updateDoc,deleteDoc,writeBatch,query,where,orderBy,limit} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 const firebaseConfig = {
-  apiKey: "AIzaSyBdYDJgVZLUuZfKGUVtFihcbBbddO5jdQw",
-  authDomain: "shr-eos-2026.firebaseapp.com",
-  projectId: "shr-eos-2026",
-  storageBucket: "shr-eos-2026.firebasestorage.app",
-  messagingSenderId: "589712256015",
-  appId: "1:589712256015:web:54c90208278873b570077a"
+  apiKey: "AIzaSyB7nMO77RlxyJJSYWPaCcL_m4JV4CgAbNQ",
+  authDomain: "shr-hof-eos2026.firebaseapp.com",
+  projectId: "shr-hof-eos2026",
+  storageBucket: "shr-hof-eos2026.firebasestorage.app",
+  messagingSenderId: "453836292852",
+  appId: "1:453836292852:web:40b9474771806279c794a1"
 };
 const app=initializeApp(firebaseConfig),auth=getAuth(app),db=getFirestore(app),$=id=>document.getElementById(id);
 // Display names for sets 1-4 (CSV and database still use the numbers 1-4)
